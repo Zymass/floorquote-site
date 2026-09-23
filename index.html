@@ -1,106 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FloorQuote — Scan a room, quote in minutes</title>
-<meta name="description" content="FloorQuote turns an iPhone Pro into a flooring estimating tool: scan a room with LiDAR, review the measurements, and generate a client-ready PDF quote on site.">
-<style>
-  :root{
-    --accent:#2A3FB0; --accent-2:#3A4FD0; --ink:#11151C; --muted:#5A6472;
-    --bg:#FFFFFF; --surface:#F4F6FC; --hairline:#E4E8F2;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --accent:#7184F2; --accent-2:#8C9CFF; --ink:#EBEEF6; --muted:#9AA3B2;
-           --bg:#0B0F15; --surface:#141A24; --hairline:#222A38; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-       color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--accent);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
-  nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--hairline)}
-  .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px}
-  .logo{width:30px;height:30px;border-radius:8px;background:var(--accent);position:relative;flex:none}
-  .logo::after{content:"";position:absolute;inset:7px;border:2.5px solid #fff;border-radius:3px}
-  .nav-links a{margin-left:20px;color:var(--muted);font-size:15px}
-  header.hero{padding:72px 0 56px;text-align:center}
-  .hero h1{font-size:44px;line-height:1.12;margin:0 0 16px;letter-spacing:-0.02em}
-  .hero p.sub{font-size:20px;color:var(--muted);max-width:640px;margin:0 auto 28px}
-  .pill{display:inline-block;font-size:13px;color:var(--accent);background:var(--surface);
-        border:1px solid var(--hairline);padding:6px 14px;border-radius:999px;margin-bottom:24px}
-  .cta{display:inline-block;background:var(--accent);color:#fff;font-weight:600;font-size:16px;
-       padding:13px 26px;border-radius:12px}
-  .cta:hover{background:var(--accent-2);text-decoration:none}
-  .note{font-size:14px;color:var(--muted);margin-top:14px}
-  section{padding:48px 0;border-top:1px solid var(--hairline)}
-  h2{font-size:28px;letter-spacing:-0.01em;margin:0 0 28px;text-align:center}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-  .card{background:var(--surface);border:1px solid var(--hairline);border-radius:16px;padding:22px}
-  .card h3{margin:0 0 8px;font-size:18px}
-  .card p{margin:0;color:var(--muted);font-size:15px}
-  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .step{position:relative;padding:22px;border:1px solid var(--hairline);border-radius:16px}
-  .step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;
-       width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-weight:600;margin-bottom:12px}
-  .step h3{margin:0 0 6px;font-size:17px}
-  .step p{margin:0;color:var(--muted);font-size:15px}
-  .privacy-strip{text-align:center;color:var(--muted);font-size:16px}
-  footer{padding:36px 0 56px;border-top:1px solid var(--hairline);color:var(--muted);font-size:14px;
-         display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
-  footer a{color:var(--muted);margin-right:16px}
-  @media (max-width:560px){ .hero h1{font-size:34px} .hero p.sub{font-size:18px} }
-</style>
+<meta charset="utf-8">
+<title>FloorQuote</title>
+<link rel="canonical" href="https://iliafiliaev.com/floorquote/">
+<meta http-equiv="refresh" content="0; url=https://iliafiliaev.com/floorquote/">
+<script>location.replace("https://iliafiliaev.com/floorquote/" + location.hash);</script>
 </head>
 <body>
-<div class="wrap">
-  <nav>
-    <div class="brand"><span class="logo" aria-hidden="true"></span> FloorQuote</div>
-    <div class="nav-links">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </div>
-  </nav>
-
-  <header class="hero">
-    <span class="pill">For flooring installers &amp; small shops</span>
-    <h1>Scan a room, quote in minutes.</h1>
-    <p class="sub">FloorQuote turns your iPhone Pro into a flooring estimating tool. Walk the room, get the floor area automatically, pick your product, and hand the client a branded PDF quote — on site.</p>
-    <a class="cta" href="#how">See how it works</a>
-    <p class="note">Room scanning requires an iPhone Pro with a LiDAR scanner.</p>
-  </header>
-
-  <section>
-    <h2>Built for the way you quote</h2>
-    <div class="grid">
-      <div class="card"><h3>Scan-assisted measurement</h3><p>Walk the room with the LiDAR scanner and get floor area and perimeter automatically — no tape, no graph paper.</p></div>
-      <div class="card"><h3>Flooring-smart math</h3><p>Pattern-aware waste factors (straight, diagonal, herringbone), boxes, underlayment, transitions, and baseboard — done for you.</p></div>
-      <div class="card"><h3>Your price book</h3><p>Set your products and rates once. Every quote uses your numbers, so the total is yours, not a guess.</p></div>
-      <div class="card"><h3>Client-ready PDF</h3><p>Generate a clean, branded quote you can send or print before you leave the driveway.</p></div>
-    </div>
-  </section>
-
-  <section id="how">
-    <h2>How it works</h2>
-    <div class="steps">
-      <div class="step"><h3>Scan</h3><p>Open a new job and walk each room. FloorQuote captures the floor plan with the LiDAR scanner.</p></div>
-      <div class="step"><h3>Review</h3><p>Confirm and adjust each room's area and perimeter. It's a professional estimate, scan-assisted — you stay in control.</p></div>
-      <div class="step"><h3>Quote</h3><p>Pick the product, and FloorQuote builds the materials list, labor, and total — then exports a branded PDF.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <p class="privacy-strip">No ads. No tracking. No account. Your scans and quotes stay on your device.</p>
-  </section>
-
-  <footer>
-    <div>© 2026 FloorQuote</div>
-    <div>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-    </div>
-  </footer>
-</div>
+<p>FloorQuote has moved to <a href="https://iliafiliaev.com/floorquote/">https://iliafiliaev.com/floorquote/</a>.</p>
 </body>
 </html>
